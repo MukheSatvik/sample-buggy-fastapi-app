@@ -3,6 +3,6 @@ from app.models.user import User
 
 def get_user():
 
-    user = None
+    user = User(id=1, name="demo-user")
 
     return user.id
